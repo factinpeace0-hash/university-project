@@ -1,4 +1,4 @@
-package com.example.studentdigitalid
+package com.example.studentdigitalid.ui
 
 import android.app.Activity
 import android.app.AlertDialog
@@ -13,6 +13,8 @@ import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
+import com.example.studentdigitalid.R
+import com.example.studentdigitalid.model.Student
 
 class MainActivity : Activity() {
 
@@ -90,7 +92,7 @@ class MainActivity : Activity() {
                 } else {
                     AlertDialog.Builder(this)
                         .setTitle("About")
-                        .setMessage("Student Digital ID Card\\nMade with Kotlin and XML.")
+                        .setMessage("Student Digital ID Card\nMade with Kotlin and XML.")
                         .setPositiveButton("OK", null)
                         .show()
                 }

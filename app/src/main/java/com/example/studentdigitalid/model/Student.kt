@@ -1,6 +1,6 @@
-package com.example.studentdigitalid
+package com.example.studentdigitalid.model
 
-// A simple class that stores student information.
+// Stores the student details displayed on the digital ID card.
 class Student(
     var name: String,
     var studentId: String,
